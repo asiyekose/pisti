@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pişti Pro | Portfolyo Oyunu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <h2 class="title">🃏 PİŞTİ PRO</h2>
+        
+        <div class="scoreboard">
+            <div class="score-box">Sen: <span id="player-score">0</span></div>
+            <div class="score-box">Bilgisayar: <span id="cpu-score">0</span></div>
+        </div>
+
+        <div class="table">
+            <div id="middle-card" class="card empty">Yerdeki Kart</div>
+        </div>
+
+        <div id="player-hand" class="hand">
+            </div>
+
+        <div class="controls">
+            <button onclick="startGame()" class="btn-start">Oyunu Başlat / Yeniden Kur</button>
+            <p id="game-status">Hazır mısın?</p>
+        </div>
+    </div>
+
+    <div id="result-modal" class="modal">
+        <div class="modal-content">
+            <h2 id="winner-text">Tebrikler!</h2>
+            <p id="final-scores">Sen: 0 - Bilgisayar: 0</p>
+            <button onclick="closeModalAndRestart()" class="btn-restart">Tekrar Oyna</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
